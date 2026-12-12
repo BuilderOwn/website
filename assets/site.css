@@ -272,7 +272,7 @@ a.card.trade .more{margin-top:auto;padding-top:8px;font-weight:700;font-size:15p
 }
 
 /* home hero: drone view of a roof, headline laid on the roof */
-.roof-hero{background:var(--navy-ink)}
+.roof-hero{background:var(--navy-ink);padding:0}
 .roof-frame{position:relative;width:100%;aspect-ratio:2/1;overflow:hidden}
 .roof-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
 .roof-shade{position:absolute;inset:0;background:
