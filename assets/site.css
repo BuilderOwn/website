@@ -270,3 +270,23 @@ a.card.trade .more{margin-top:auto;padding-top:8px;font-weight:700;font-size:15p
   .hero-grid{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;gap:48px}
   .hero-grid .hero-board{grid-column:1/-1}
 }
+
+/* home hero: drone view of a roof, headline laid on the roof */
+.roof-hero{background:var(--navy-ink)}
+.roof-frame{position:relative;width:100%;aspect-ratio:2/1;overflow:hidden}
+.roof-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.roof-shade{position:absolute;inset:0;background:
+  radial-gradient(ellipse 34% 30% at 62.5% 51%, rgb(16 24 38 / .38), rgb(16 24 38 / 0) 100%),
+  linear-gradient(rgb(16 24 38 / .10), rgb(16 24 38 / .28))}
+.roof-title{position:absolute;left:62.5%;top:51%;transform:translate(-50%,-50%);width:50%;margin:0;text-align:center;
+  color:#fff;font-size:clamp(30px,6.2vw,104px);line-height:.98;letter-spacing:-.04em;font-weight:800;
+  text-shadow:0 2px 3px rgb(0 0 0 / .35),0 8px 32px rgb(0 0 0 / .45)}
+.roof-title em{font-style:normal;color:var(--copper-light)}
+.hero-after{padding-top:clamp(32px,5vw,56px)}
+.lead-big{font-size:clamp(19px,2.1vw,23px);color:var(--ink);max-width:60ch}
+@media (max-width:700px){
+  .roof-frame{aspect-ratio:4/5}
+  .roof-frame img{object-position:60% 50%}
+  .roof-shade{background:radial-gradient(ellipse 48% 26% at 57% 52%, rgb(16 24 38 / .42), rgb(16 24 38 / 0) 100%),linear-gradient(rgb(16 24 38 / .10), rgb(16 24 38 / .28))}
+  .roof-title{left:57%;top:52%;width:80%;font-size:clamp(34px,11vw,56px)}
+}
