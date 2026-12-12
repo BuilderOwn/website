@@ -44,8 +44,27 @@ Only one SPF record is allowed. If another service ever needs to send as @builde
 - No competitor CRM names in copy. No No Middleman branding: BuilderOwn stands on its own.
 - Contact address on the site: jacob@builderown.com.
 
-## Still to do (not part of this setup)
+## Site layout
 
-- The real site (Claude Code).
-- `sitemap.xml` and `robots.txt`, then submit the sitemap in Search Console.
-- Optionally: favicon, social share image, a contact or waitlist form (Netlify Forms works on the free plan).
+| Path | Page |
+| --- | --- |
+| `/` | Home |
+| `/product/` | Core CRM and add-ons |
+| `/get-started/` | Install and run guide (repo link `github.com/BuilderOwn/builderown` is a placeholder until the code is public) |
+| `/demo/` | Demo hub |
+| `/demo/proposal-builder/` | Interactive Proposal Builder demo, sample data only (fictional "Summit Ridge Roofing") |
+| `/contact/` | Early access form (Netlify Forms, form name `early-access`), thanks page at `/contact/thanks/` |
+| `/404.html` | Not found |
+
+- `assets/chrome.css`: header and footer (own class names and `--bo-*` variables so demo pages can use them without clashes), plus the self-hosted Inter font.
+- `assets/site.css`: everything else on the regular pages. Colors are the CRM's tokens (navy `#1d2c42`, copper `#ad5f1a`).
+- `assets/site.js`: phone menu and the Copy buttons on code blocks.
+- The header and footer are repeated in every page. Change them in all pages together.
+- The Proposal Builder demo carries its own styles and script; it loads `chrome.css` only.
+- Netlify Forms needs **form detection** turned on (Netlify: Project configuration, Forms). Submissions show under Forms and can be emailed to jacob@builderown.com.
+
+## Still to do
+
+- Submit `/sitemap.xml` in Search Console once the site is live.
+- Point the install guide at the real public repo when the CRM code is released, and remove the "code goes public soon" note on `/get-started/`.
+- More demos (job board, door knocking map, automations).
