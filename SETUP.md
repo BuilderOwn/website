@@ -53,6 +53,9 @@ Only one SPF record is allowed. If another service ever needs to send as @builde
 | `/get-started/` | Install and run guide (repo link `github.com/BuilderOwn/builderown` is a placeholder until the code is public) |
 | `/demo/` | Demo hub |
 | `/demo/proposal-builder/` | Interactive Proposal Builder demo, sample data only (fictional "Summit Ridge Roofing") |
+| `/for/` and `/for/<trade>/` | Who it's for: roofing, gutters, insurance-restoration, door-to-door |
+| `/about/` | About BuilderOwn (founder story to come; placeholder comment marks where it goes) |
+| `/privacy/`, `/terms/` | Website privacy policy and terms of use (not legal advice; have a lawyer review before paid customers) |
 | `/contact/` | Early access form (Netlify Forms, form name `early-access`), thanks page at `/contact/thanks/` |
 | `/404.html` | Not found |
 
