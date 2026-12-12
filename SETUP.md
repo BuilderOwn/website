@@ -49,6 +49,7 @@ Only one SPF record is allowed. If another service ever needs to send as @builde
 | Path | Page |
 | --- | --- |
 | `/` | Home |
+| `/hosting/` | "We run it for you": hosted setup offer, 14-day guarantee, founding partners. Call button goes to `/contact/?want=setup` until the booking page exists |
 | `/product/` | Core CRM and add-ons |
 | `/get-started/` | Install and run guide (repo link `github.com/BuilderOwn/builderown` is a placeholder until the code is public) |
 | `/demo/` | Demo hub |

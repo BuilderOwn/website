@@ -43,3 +43,11 @@
     box.appendChild(b);
   });
 })();
+// Contact form: ?want=setup ticks "Set it up for me".
+(function () {
+  try {
+    if (new URLSearchParams(location.search).get('want') !== 'setup') return;
+    var box = document.querySelector('input[name="interest"][value="Set it up for me"]');
+    if (box) box.checked = true;
+  } catch (e) {}
+})();
