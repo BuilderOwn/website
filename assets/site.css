@@ -317,3 +317,15 @@ details.tool p.src{font-size:14px}
 .btn.gh svg{width:20px;height:20px}
 .form label.check{display:flex;gap:10px;align-items:flex-start;font-size:16px;text-transform:none;letter-spacing:0;font-weight:500;color:var(--ink)}
 .form label.check input{width:22px;height:22px;flex:none;margin-top:1px;accent-color:var(--copper)}
+.form-msg{margin:0;padding:12px 14px;border-radius:12px;background:#fdf1e7;border:1px solid #e9c39f;color:#6b3a10;font-size:15px}
+.form-msg:focus{outline:2px solid var(--navy);outline-offset:2px}
+/* home hero headline: keeps "The contractor CRM" on one line */
+.home-title{font-size:clamp(32px,4.6vw,58px)}
+.card .tag{align-self:flex-start}
+.h1-sub{font-size:clamp(28px,4vw,44px)}
+.not-yet{margin-top:28px}
+.form .hint{font-size:14px;font-weight:500;letter-spacing:0;text-transform:none;color:var(--muted)}
+.form label.check.small{font-size:14px;color:var(--muted)}
+.form input[type=checkbox]:focus-visible{outline:3px solid var(--navy);outline-offset:2px;box-shadow:none}
+.form.tried input:invalid,.form.tried select:invalid{border-color:#b42318;box-shadow:0 0 0 3px rgb(180 35 24 / .12)}
+.form.tried label.check input:invalid{outline:2px solid #b42318;outline-offset:2px}
