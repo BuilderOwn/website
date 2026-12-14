@@ -51,3 +51,44 @@
     if (box) box.checked = true;
   } catch (e) {}
 })();
+// Where a visitor came from, for the lead source on every form. No cookies: the first page of a visit saves its
+// campaign tags (utm_*), the page it landed on and an outside referring site (host only) in sessionStorage. Each form
+// with matching hidden fields (utm_source, utm_medium, utm_campaign, utm_term, utm_content, landing, referrer) gets them.
+(function () {
+  'use strict';
+  var KEY = 'bo_first_touch';
+  var UTM = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+  var clip = function (v, n) { return String(v || '').slice(0, n); };
+  var here = {};
+  try {
+    var q = new URLSearchParams(window.location.search);
+    UTM.forEach(function (k) { if (q.get(k)) here[k] = clip(q.get(k), 100); });
+  } catch (e) {}
+  var outside = '';
+  try {
+    if (document.referrer) {
+      var host = new URL(document.referrer).hostname;
+      if (host && host !== window.location.hostname && !/(^|\.)builderown\.com$/i.test(host)) outside = clip(host, 120);
+    }
+  } catch (e) {}
+  var first = null;
+  try { first = JSON.parse(window.sessionStorage.getItem(KEY) || 'null'); } catch (e) {}
+  if (!first) {
+    first = { landing: clip(window.location.pathname, 200), referrer: outside };
+    UTM.forEach(function (k) { if (here[k]) first[k] = here[k]; });
+    try { window.sessionStorage.setItem(KEY, JSON.stringify(first)); } catch (e) {}
+  }
+  window.builderOwnFirstTouch = function () {
+    var out = {};
+    UTM.concat(['landing', 'referrer']).forEach(function (k) { out[k] = first[k] || here[k] || ''; });
+    if (!out.referrer) out.referrer = outside;
+    return out;
+  };
+  var src = window.builderOwnFirstTouch();
+  Array.prototype.forEach.call(document.forms, function (form) {
+    Object.keys(src).forEach(function (k) {
+      var el = form.elements[k];
+      if (el && el.type === 'hidden' && !el.value && src[k]) el.value = src[k];
+    });
+  });
+})();

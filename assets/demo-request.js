@@ -24,13 +24,9 @@
   var tsWidget = null;
   var loadedAt = Date.now();
 
-  // Where the visitor came from, for the pipeline's lead source. No cookies.
+  // Where the visitor came from (utm tags, landing page, outside referrer) is filled in by site.js from the first page
+  // of the visit. No cookies.
   var params = new URLSearchParams(window.location.search);
-  ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'].forEach(function (k) {
-    var el = form.elements[k];
-    if (el && params.get(k)) el.value = params.get(k).slice(0, 100);
-  });
-  if (form.elements.referrer) form.elements.referrer.value = (document.referrer || '').slice(0, 300);
   if (form.elements.trade && params.get('trade')) {
     var want = params.get('trade');
     Array.prototype.forEach.call(form.elements.trade.options, function (o) { if (o.value === want) o.selected = true; });

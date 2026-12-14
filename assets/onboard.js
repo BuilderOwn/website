@@ -4,6 +4,17 @@
   'use strict';
   var frame = document.getElementById('bo-setup-form');
   if (!frame) return;
+  // Pass the visit's campaign tags (saved by site.js on the first page of the visit) to the setup form, so the lead
+  // in the CRM shows where it came from.
+  try {
+    var src = window.builderOwnFirstTouch ? window.builderOwnFirstTouch() : {};
+    var url = new URL(frame.getAttribute('src'));
+    var added = false;
+    ['utm_source', 'utm_campaign'].forEach(function (k) {
+      if (src[k] && !url.searchParams.get(k)) { url.searchParams.set(k, src[k]); added = true; }
+    });
+    if (added) frame.src = url.toString();
+  } catch (e) {}
   var heard = false;
   window.addEventListener('message', function (e) {
     if (e.origin !== 'https://app.builderown.com') return;
