@@ -324,3 +324,5 @@ details.tool p.src{font-size:14px}
 .card .tag{align-self:flex-start}
 .h1-sub{font-size:clamp(28px,4vw,44px)}
 .not-yet{margin-top:28px}
+.form .hint{font-size:14px;font-weight:500;letter-spacing:0;text-transform:none;color:var(--muted)}
+.form label.check.small{font-size:14px;color:var(--muted)}

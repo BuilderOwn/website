@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Get a free demo login | BuilderOwn</title>
-<meta name="description" content="Get your own 14-day demo of BuilderOwn, the contractor CRM you own. A private sample company with jobs, quotes and photos. No card, no install.">
+<title>Get a Demo Login | BuilderOwn</title>
+<meta name="description" content="Get your own BuilderOwn demo company for 14 days: sample jobs, quotes and invoices to click through. Your login arrives by email in minutes. No card, no install.">
 <link rel="canonical" href="https://builderown.com/demo/request/">
 <meta name="theme-color" content="#1d2c42">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -12,15 +12,15 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BuilderOwn">
-<meta property="og:title" content="Get a free demo login | BuilderOwn">
-<meta property="og:description" content="Get your own 14-day demo of BuilderOwn, the contractor CRM you own. A private sample company with jobs, quotes and photos. No card, no install.">
+<meta property="og:title" content="Get a Demo Login | BuilderOwn">
+<meta property="og:description" content="Get your own BuilderOwn demo company for 14 days: sample jobs, quotes and invoices to click through. Your login arrives by email in minutes. No card, no install.">
 <meta property="og:url" content="https://builderown.com/demo/request/">
 <meta property="og:image" content="https://builderown.com/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Get a free demo login | BuilderOwn">
-<meta name="twitter:description" content="Get your own 14-day demo of BuilderOwn, the contractor CRM you own. A private sample company with jobs, quotes and photos. No card, no install.">
+<meta name="twitter:title" content="Get a Demo Login | BuilderOwn">
+<meta name="twitter:description" content="Get your own BuilderOwn demo company for 14 days: sample jobs, quotes and invoices to click through. Your login arrives by email in minutes. No card, no install.">
 <meta name="twitter:image" content="https://builderown.com/assets/og.png">
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/chrome.css">
@@ -38,27 +38,28 @@
 </header>
 <main id="main">
 
-<div class="page-head"><div class="wrap narrow"><span class="eyebrow">Demo login</span><h1>Get your own demo login</h1><p class="lead">You get a private copy of a sample contracting company, filled with jobs, quotes and photos. Click around, move jobs, build a quote. It's yours for 14 days, then it's deleted.</p></div></div>
+<div class="page-head"><div class="wrap narrow"><span class="eyebrow">Demo login</span><h1>Get your own demo login</h1><p class="lead">You get your own private demo company: a copy of a sample contracting company, filled with jobs, quotes and photos. Click around, move jobs, build a quote. It's yours for 14 days, then it's deleted. Your real setup uses your own trade, stages and prices.</p></div></div>
 <section style="padding-top:0">
   <div class="wrap narrow">
     <ul class="check" style="margin:0 0 24px">
-      <li>Your login arrives by email in a few minutes</li>
+      <li>Your login arrives by email in minutes</li>
       <li>Nobody else sees your demo company</li>
-      <li>Texts and emails never leave the demo, so you can't bother a real customer</li>
+      <li>Texts and emails stay inside the demo, so you can't bother a real customer</li>
       <li>No card, no install</li>
     </ul>
     <form id="demo-form" class="form card" name="demo-request" method="POST" action="/demo/request/thanks/" data-netlify="true" netlify-honeypot="company_website" novalidate>
       <input type="hidden" name="form-name" value="demo-request">
       <p class="hp"><label>Leave this empty <input name="company_website" tabindex="-1" autocomplete="off"></label></p>
-      <input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_term"><input type="hidden" name="utm_content"><input type="hidden" name="referrer">
+      <input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_term"><input type="hidden" name="utm_content"><input type="hidden" name="landing"><input type="hidden" name="referrer">
       <div class="two">
         <label>Your name<input name="name" autocomplete="name" maxlength="80" required></label>
         <label>Company<input name="company" autocomplete="organization" maxlength="120" required></label>
       </div>
       <div class="two">
-        <label>Work email<input type="email" name="email" autocomplete="email" maxlength="160" required></label>
-        <label>Mobile phone<input type="tel" name="phone" autocomplete="tel" inputmode="tel" maxlength="30" required></label>
+        <label>Work email<input type="email" name="email" autocomplete="email" maxlength="160" required aria-describedby="email-hint"><span class="hint" id="email-hint">Your login goes here.</span></label>
+        <label>Mobile phone (optional)<input type="tel" name="phone" autocomplete="tel" inputmode="tel" maxlength="30"></label>
       </div>
+      <label class="check small"><input type="checkbox" name="text_ok" value="yes"> <span>Yes, BuilderOwn may text me at this number about my demo and BuilderOwn's products. Agreeing isn't required to get a demo. Message frequency varies. Message and data rates may apply. Reply STOP to opt out, HELP for help.</span></label>
       <div class="two">
         <label>Main trade<select name="trade" required>
           <option value="" selected disabled>Pick one</option>
@@ -79,12 +80,12 @@
         </select></label>
       </div>
       <label>What do you use now? (optional)<input name="current_tool" maxlength="120" placeholder="A CRM, spreadsheets, a notebook..."></label>
-      <label class="check"><input type="checkbox" name="terms" value="yes" required> <span>I agree to the <a href="/demo/terms/">demo terms</a> and the <a href="/privacy/">privacy policy</a>. I won't put real customer information in the demo.</span></label>
-      <label class="check"><input type="checkbox" name="text_ok" value="yes"> <span>Optional: BuilderOwn may text me at the number above about my demo. Up to 4 texts. Message and data rates may apply. Reply STOP to stop. Not needed to get a demo.</span></label>
+      <label class="check"><input type="checkbox" name="terms" value="yes" required> <span>I agree to the <a href="/demo/terms/" target="_blank" rel="noopener">Demo terms</a> and <a href="/privacy/" target="_blank" rel="noopener">Privacy policy</a>. I won't put real customer information in the demo.</span></label>
       <div id="demo-turnstile"></div>
       <p id="demo-msg" class="form-msg" role="alert" tabindex="-1" hidden></p>
       <div><button class="btn btn-primary" type="submit">Send me a demo login</button></div>
-      <p class="muted" style="font-size:14px;margin:0">We'll email your login and a few short notes about the demo, and Jacob may call once to see if you have questions. Rather talk first? <a href="/onboard/">Book a call</a>.</p>
+      <p class="muted" style="font-size:14px;margin:0">We'll email your login and a reminder before it ends, and may follow up by email or phone. Unsubscribe any time.</p>
+      <p class="muted" style="font-size:14px;margin:0">Rather talk first? <a href="/onboard/#book">Book a call</a>.</p>
     </form>
   </div>
 </section>
