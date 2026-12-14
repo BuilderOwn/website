@@ -90,3 +90,6 @@ Every request lands in Netlify Forms (form `demo-request`) and emails Jacob. Unt
 ## When the demo server's sign-up endpoint goes live
 - Put the public Turnstile site key in `assets/demo-request.js` (`TURNSTILE_SITE_KEY`) and deploy it BEFORE the demo server's Turnstile secret is set, so real requests carry a token.
 - Change "We email your login, within one business day at most" back to "Your login comes by email in minutes" (and "We email you within one business day at most" back to the login wording) on /, /demo/, /demo/request/ (page text and meta) and /onboard/, but only after a real request has gone end to end.
+
+## License
+The code will be released under AGPL-3.0 (decided Dec 14, 2026; it replaced the earlier Apache 2.0 plan). The footer, /product/, /terms/ and the home and roofing FAQs say so. Keep them in step if the license changes.
