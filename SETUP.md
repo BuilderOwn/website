@@ -49,7 +49,10 @@ Only one SPF record is allowed. If another service ever needs to send as @builde
 | Path | Page |
 | --- | --- |
 | `/` | Home |
-| `/hosting/` | "We run it for you": hosted setup offer, 14-day guarantee, founding partners. Call button goes to `/contact/?want=setup` until the booking page exists |
+| `/hosting/` | "We run it for you": hosted setup offer, founding partners, no go-live guarantee. Buttons go to `/onboard/` |
+| `/onboard/` | Onboarding: step 1 is the "Hosting and setup" lead form from app.builderown.com (iframe; leads land as New Lead jobs, source Website, in BuilderOwn's own company), step 2 is Jacob's Google Calendar booking page ("30 min with Jacob", embedded), then the 10 steps to go-live with You / Us / Time for each. Header CTA "Start onboarding" points here |
+| `/onboard/share-access/` | How customers give us access to their old software (add a user, make a key, or export), our rules, and "Moving from X" steps per tool with links to each vendor's help pages. The only page allowed to name competitor tools |
+| `/community/` | Feedback, feature requests, code suggestions. Feedback form is Netlify Forms (form name `feedback`), thanks at `/community/thanks/`. Links to the public repo `github.com/BuilderOwn/community` (issues with forms, Discussions on) |
 | `/product/` | Core CRM and add-ons |
 | `/get-started/` | Install and run guide (repo link `github.com/BuilderOwn/builderown` is a placeholder until the code is public) |
 | `/demo/` | Demo hub |
@@ -65,6 +68,7 @@ Only one SPF record is allowed. If another service ever needs to send as @builde
 - `assets/site.js`: phone menu and the Copy buttons on code blocks.
 - The header and footer are repeated in every page. Change them in all pages together.
 - The Proposal Builder demo carries its own styles and script; it loads `chrome.css` only.
+- The lead form URL, booking link and community repo are constants at the top of the generator (`LEADFORM`, `BOOKING`, `GH`). If the CRM form gets a new link, change `LEADFORM`.
 - Netlify Forms needs **form detection** turned on (Netlify: Project configuration, Forms). Submissions show under Forms and can be emailed to jacob@builderown.com.
 
 ## Still to do
@@ -72,3 +76,5 @@ Only one SPF record is allowed. If another service ever needs to send as @builde
 - Submit `/sitemap.xml` in Search Console once the site is live.
 - Point the install guide at the real public repo when the CRM code is released, and remove the "code goes public soon" note on `/get-started/`.
 - More demos (job board, door knocking map, automations).
+- Netlify: turn on email notifications for the `feedback` form so it reaches jacob@builderown.com.
+- When the code goes public, point "Suggest code" on `/community/` at the code repo and add the contributor agreement bot.
