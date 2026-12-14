@@ -319,3 +319,6 @@ details.tool p.src{font-size:14px}
 .form label.check input{width:22px;height:22px;flex:none;margin-top:1px;accent-color:var(--copper)}
 .form-msg{margin:0;padding:12px 14px;border-radius:12px;background:#fdf1e7;border:1px solid #e9c39f;color:#6b3a10;font-size:15px}
 .form-msg:focus{outline:2px solid var(--navy);outline-offset:2px}
+/* home hero headline: keeps "The contractor CRM" on one line */
+.home-title{font-size:clamp(32px,4.6vw,58px)}
+.card .tag.core{align-self:flex-start}
