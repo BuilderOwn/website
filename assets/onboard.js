@@ -1,5 +1,5 @@
 // The embedded setup form on /onboard/: grows to fit its content (the form posts its height), and if it hasn't
-// loaded after 8 seconds (the app server is down or being updated), offers other ways in so no lead is lost.
+// loaded after 5 seconds (the app server is down or being updated), offers other ways in so no lead is lost.
 (function () {
   'use strict';
   var frame = document.getElementById('bo-setup-form');
@@ -35,6 +35,6 @@
     p.innerHTML =
       'Form not loading? <a href="/demo/request/">Get a demo login here</a> or email ' +
       '<a href="mailto:jacob@builderown.com">jacob@builderown.com</a> and we’ll set it up with you.';
-    frame.parentNode.insertBefore(p, frame.nextSibling);
-  }, 8000);
+    frame.parentNode.insertBefore(p, frame);
+  }, 5000);
 })();

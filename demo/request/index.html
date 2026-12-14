@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Get a Demo Login | BuilderOwn</title>
-<meta name="description" content="Get your own BuilderOwn demo company for 14 days: sample jobs, quotes and invoices to click through. Your login arrives by email in minutes. No card needed.">
+<meta name="description" content="Get your own BuilderOwn demo company for 14 days: sample jobs, quotes and invoices to click through. We email your login within one business day at most. No card needed.">
 <link rel="canonical" href="https://builderown.com/demo/request/">
 <meta name="theme-color" content="#1d2c42">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -13,14 +13,14 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BuilderOwn">
 <meta property="og:title" content="Get a Demo Login | BuilderOwn">
-<meta property="og:description" content="Get your own BuilderOwn demo company for 14 days: sample jobs, quotes and invoices to click through. Your login arrives by email in minutes. No card needed.">
+<meta property="og:description" content="Get your own BuilderOwn demo company for 14 days: sample jobs, quotes and invoices to click through. We email your login within one business day at most. No card needed.">
 <meta property="og:url" content="https://builderown.com/demo/request/">
 <meta property="og:image" content="https://builderown.com/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Get a Demo Login | BuilderOwn">
-<meta name="twitter:description" content="Get your own BuilderOwn demo company for 14 days: sample jobs, quotes and invoices to click through. Your login arrives by email in minutes. No card needed.">
+<meta name="twitter:description" content="Get your own BuilderOwn demo company for 14 days: sample jobs, quotes and invoices to click through. We email your login within one business day at most. No card needed.">
 <meta name="twitter:image" content="https://builderown.com/assets/og.png">
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/chrome.css">
@@ -42,21 +42,21 @@
 <section style="padding-top:0">
   <div class="wrap narrow">
     <ul class="check" style="margin:0 0 24px">
-      <li>Your login arrives by email in minutes</li>
+      <li>We email your login, within one business day at most</li>
       <li>Nobody else sees your demo company</li>
       <li>Texts and emails stay inside the demo, so you can't bother a real customer</li>
       <li>No card, no install</li>
     </ul>
     <form id="demo-form" class="form card" name="demo-request" method="POST" action="/demo/request/thanks/" data-netlify="true" netlify-honeypot="company_website" novalidate>
       <input type="hidden" name="form-name" value="demo-request">
-      <p class="hp"><label>Leave this empty <input name="company_website" tabindex="-1" autocomplete="off"></label></p>
+      <p class="hp" aria-hidden="true"><label>Leave this empty <input name="company_website" tabindex="-1" autocomplete="off"></label></p>
       <input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_term"><input type="hidden" name="utm_content"><input type="hidden" name="landing"><input type="hidden" name="referrer">
       <div class="two">
         <label>Your name<input name="name" autocomplete="name" maxlength="80" required></label>
         <label>Company<input name="company" autocomplete="organization" maxlength="120" required></label>
       </div>
       <div class="two">
-        <label>Work email<input type="email" name="email" autocomplete="email" maxlength="160" required aria-describedby="email-hint"><span class="hint" id="email-hint">Your login goes here.</span></label>
+        <label>Work email<input type="email" name="email" pattern="[^@\s]+@[^@\s]+\.[^@\s]{2,}" title="An email address like you@yourcompany.com" autocomplete="email" maxlength="160" required aria-describedby="email-hint"><span class="hint" id="email-hint">Your login goes here.</span></label>
         <label>Mobile phone (optional)<input type="tel" name="phone" autocomplete="tel" inputmode="tel" maxlength="30"></label>
       </div>
       <label class="check small"><input type="checkbox" name="text_ok" value="yes"> <span>Yes, BuilderOwn may text me at this number about my demo and BuilderOwn's products. Agreeing isn't required to get a demo. Message frequency varies. Message and data rates may apply. Reply STOP to opt out, HELP for help.</span></label>

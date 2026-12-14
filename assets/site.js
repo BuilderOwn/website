@@ -3,16 +3,33 @@
   var bar = document.querySelector('.sitebar');
   var btn = document.querySelector('.menu-btn');
   if (bar && btn) {
+    var nav = document.getElementById(btn.getAttribute('aria-controls'));
+    var links = function () { return nav ? Array.prototype.slice.call(nav.querySelectorAll('a')) : []; };
+    var close = function (focusBtn) {
+      bar.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+      if (focusBtn) btn.focus();
+    };
     btn.addEventListener('click', function () {
       var open = bar.classList.toggle('open');
       btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      // The links come before the button in the page, so move focus into the open menu.
+      if (open && links()[0]) links()[0].focus();
     });
     document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && bar.classList.contains('open')) {
-        bar.classList.remove('open');
-        btn.setAttribute('aria-expanded', 'false');
-        btn.focus();
-      }
+      if (!bar.classList.contains('open')) return;
+      if (e.key === 'Escape') { close(true); return; }
+      if (e.key !== 'Tab') return;
+      var l = links();
+      if (!l.length) return;
+      // Keep Tab inside the open menu: last link goes back to the button, the button goes to the first link.
+      if (!e.shiftKey && document.activeElement === l[l.length - 1]) { e.preventDefault(); btn.focus(); }
+      else if (!e.shiftKey && document.activeElement === btn) { e.preventDefault(); l[0].focus(); }
+      else if (e.shiftKey && document.activeElement === l[0]) { e.preventDefault(); btn.focus(); }
+      else if (e.shiftKey && document.activeElement === btn) { e.preventDefault(); l[l.length - 1].focus(); }
+    });
+    document.addEventListener('click', function (e) {
+      if (bar.classList.contains('open') && !bar.contains(e.target)) close(false);
     });
   }
   document.querySelectorAll('.code').forEach(function (box) {

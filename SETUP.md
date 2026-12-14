@@ -83,3 +83,7 @@ Only one SPF record is allowed. If another service ever needs to send as @builde
 - More demos (job board, door knocking map, automations).
 - Netlify: turn on email notifications for the `feedback` form so it reaches jacob@builderown.com.
 - When the code goes public, point "Suggest code" on `/community/` at the code repo and add the contributor agreement bot.
+
+## When the demo server's sign-up endpoint goes live
+- Put the public Turnstile site key in `assets/demo-request.js` (`TURNSTILE_SITE_KEY`).
+- Change "We email your login, within one business day at most" back to "Your login comes by email in minutes" on /, /demo/, /demo/request/ (page text and meta) and /onboard/, but only after a real request has gone end to end.

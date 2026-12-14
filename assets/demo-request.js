@@ -1,5 +1,5 @@
 // Request a demo login (builderown.com/demo/request/).
-// 1. Every request is also saved in Netlify Forms (form "demo-request"), so none is ever lost and Jacob gets an email.
+// 1. Every accepted or queued request is also saved in Netlify Forms (form "demo-request"), so none is lost and Jacob gets an email.
 // 2. The request goes to the demo server, which checks it, makes the prospect's own 14-day sandbox company and emails
 //    the login. If the demo server can't be reached, the visitor is told we'll email the login within a business day.
 (function () {
@@ -61,7 +61,12 @@
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     show('');
-    if (!form.reportValidity()) return;
+    if (!form.checkValidity()) {
+      form.classList.add('tried');
+      show('Please fill in the fields marked in red, and tick the box to agree to the demo terms.');
+      form.reportValidity();
+      return;
+    }
     busy(true);
 
     var fd = new FormData(form);
@@ -80,11 +85,14 @@
       }
     }
 
-    var saved = fetch('/', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-      body: new URLSearchParams(fd).toString(),
-    }).catch(function () {});
+    // Saved in Netlify Forms only once the request is accepted or queued, so a corrected retry isn't saved twice.
+    var saveCopy = function () {
+      return fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(fd).toString(),
+      }).catch(function () {});
+    };
 
     var payload = {};
     fd.forEach(function (v, k) {
@@ -97,12 +105,16 @@
     payload.elapsedMs = Date.now() - loadedAt;
 
     var finish = function (status) {
-      withTimeout(saved, 4000).then(function () {
+      withTimeout(saveCopy(), 4000).then(function () {
         window.location.href = '/demo/request/thanks/' + (status === 'queued' ? '?s=queued' : '');
       });
     };
 
+    // If the demo server doesn't answer in 10 seconds, finish as queued so the request is still saved.
+    var ctrl = window.AbortController ? new AbortController() : null;
+    var timer = setTimeout(function () { if (ctrl) ctrl.abort(); }, 10000);
     fetch(API, {
+      signal: ctrl ? ctrl.signal : undefined,
       method: 'POST',
       mode: 'cors',
       credentials: 'omit',
@@ -110,6 +122,7 @@
       body: JSON.stringify(payload),
     })
       .then(function (r) {
+        clearTimeout(timer);
         if (r.ok) return finish('sent');
         if (r.status === 429) {
           busy(false);
@@ -129,6 +142,6 @@
         }
         finish('queued');
       })
-      .catch(function () { finish('queued'); });
+      .catch(function () { clearTimeout(timer); finish('queued'); });
   });
 })();

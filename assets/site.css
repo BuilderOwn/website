@@ -326,3 +326,6 @@ details.tool p.src{font-size:14px}
 .not-yet{margin-top:28px}
 .form .hint{font-size:14px;font-weight:500;letter-spacing:0;text-transform:none;color:var(--muted)}
 .form label.check.small{font-size:14px;color:var(--muted)}
+.form input[type=checkbox]:focus-visible{outline:3px solid var(--navy);outline-offset:2px;box-shadow:none}
+.form.tried input:invalid,.form.tried select:invalid{border-color:#b42318;box-shadow:0 0 0 3px rgb(180 35 24 / .12)}
+.form.tried label.check input:invalid{outline:2px solid #b42318;outline-offset:2px}
