@@ -322,3 +322,5 @@ details.tool p.src{font-size:14px}
 /* home hero headline: keeps "The contractor CRM" on one line */
 .home-title{font-size:clamp(32px,4.6vw,58px)}
 .card .tag.core{align-self:flex-start}
+.h1-sub{font-size:clamp(28px,4vw,44px)}
+.not-yet{margin-top:28px}
