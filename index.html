@@ -2,28 +2,207 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BuilderOwn | Own your CRM</title>
-<meta name="description" content="BuilderOwn is an open-source CRM for roofing and exterior contractors. Own your software instead of renting it.">
-<style>
-:root{--bg:#f6f4ef;--ink:#1c1b19;--muted:#5d5a53;--accent:#c4501b}
-@media (prefers-color-scheme:dark){:root{--bg:#161512;--ink:#f2efe8;--muted:#a7a299;--accent:#ee7a40}}
-*{box-sizing:border-box}
-body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:24px 16px}
-main{max-width:560px}
-.mark{font-weight:800;letter-spacing:-.02em;font-size:15px;text-transform:uppercase;color:var(--accent)}
-h1{font-size:clamp(32px,7vw,52px);line-height:1.05;letter-spacing:-.03em;margin:.35em 0 .4em}
-p{color:var(--muted);margin:0 0 1.2em}
-a{color:var(--ink);font-weight:600}
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Roofing CRM Software, Free and Open Source | BuilderOwn</title>
+<meta name="description" content="BuilderOwn is free, open-source roofing CRM software for roofers and exterior contractors: job board, quotes, invoices, texting, a canvassing app and proposals.">
+<link rel="canonical" href="https://builderown.com/">
+<meta name="theme-color" content="#1d2c42">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BuilderOwn">
+<meta property="og:title" content="Roofing CRM Software, Free and Open Source | BuilderOwn">
+<meta property="og:description" content="BuilderOwn is free, open-source roofing CRM software for roofers and exterior contractors: job board, quotes, invoices, texting, a canvassing app and proposals.">
+<meta property="og:url" content="https://builderown.com/">
+<meta property="og:image" content="https://builderown.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/chrome.css">
+<link rel="stylesheet" href="/assets/site.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"BuilderOwn","applicationCategory":"BusinessApplication","applicationSubCategory":"Roofing CRM","operatingSystem":"Web, iOS, Android (installable web app)","description":"Free, open-source roofing CRM software for roofing and exterior contractors: job board, automations, quotes and proposals, invoices and payments, texting and email, with add-ons for marketing, door knocking and proposals.","url":"https://builderown.com/","license":"https://www.apache.org/licenses/LICENSE-2.0","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"BuilderOwn","url":"https://builderown.com/"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this a free roofing CRM?","acceptedAnswer":{"@type":"Answer","text":"Yes. The software is released under the Apache 2.0 license, so you can use it, change it and run it for your business without paying us. You pay for your own server and for services you connect, like texting minutes. If you want us to set it up or host it, that's a paid service."}},{"@type":"Question","name":"Who is it for?","acceptedAnswer":{"@type":"Answer","text":"Small and mid-size roofing companies first, then gutters, siding, windows and other exterior trades. Stages, job types, price book and trades are all yours to change."}},{"@type":"Question","name":"How do I pick the best roofing CRM for my company?","acceptedAnswer":{"@type":"Answer","text":"Start with what your team actually uses every day, count the real monthly cost for every person, and make sure you can get all your data out."}},{"@type":"Question","name":"Can I get my data out?","acceptedAnswer":{"@type":"Answer","text":"Any time. The owner can download everything from Settings: jobs, people, quotes, invoices, photos and documents. And because it runs on your server, the database is yours too."}},{"@type":"Question","name":"When can I use it?","acceptedAnswer":{"@type":"Answer","text":"We're opening it up to a small group of roofing companies first. Get on the early access list and we'll reach out."}},{"@type":"Question","name":"Does it work with my phone number and payment processor?","acceptedAnswer":{"@type":"Answer","text":"Texting runs through your own Twilio number, and you can bring the number you already have. Email goes out through your Google Workspace or any mail server. Card payments go through your own processor: Square, Clover or a payment link you already use."}}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"BuilderOwn","url":"https://builderown.com/"}</script>
 </head>
 <body>
-<main>
-<div class="mark">BuilderOwn</div>
-<h1>The contractor CRM you own, not rent.</h1>
-<p>An open-source CRM built by a roofer for roofing and exterior contractors. Jobs, quotes, photos, canvassing and texting in one place, with no per-seat fees.</p>
-<p>Launching soon. Questions? <a href="mailto:jacob@builderown.com">jacob@builderown.com</a></p>
+<a class="skip" href="#main">Skip to content</a>
+<header class="sitebar">
+  <div class="s-wrap">
+    <a class="brand" href="/" aria-label="BuilderOwn home"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1d2c42"/><path d="M6.5 16.2 16 8.6l9.5 7.6" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 14.6V24h12v-9.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/><rect x="13.6" y="17.6" width="4.8" height="6.4" rx=".6" fill="#e0a868"/></svg><span>BuilderOwn</span></a>
+    <nav class="nav" id="site-nav" aria-label="Main"><a href="/product/">Product</a><a href="/for/">Who it's for</a><a href="/hosting/">We run it</a><a href="/get-started/">Get started</a><a href="/demo/">Demo</a><a href="/community/">Community</a><a class="s-cta" href="/onboard/">Start onboarding</a></nav>
+    <a class="s-cta" href="/onboard/">Start onboarding</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span></button>
+  </div>
+</header>
+<main id="main">
+
+<section class="roof-hero" aria-labelledby="hero-title">
+  <div class="roof-frame">
+    <img src="https://images.unsplash.com/photo-1755114203680-d39d95efa82c?auto=format&fit=crop&w=1600&q=72" srcset="https://images.unsplash.com/photo-1755114203680-d39d95efa82c?auto=format&fit=crop&w=800&q=72 800w, https://images.unsplash.com/photo-1755114203680-d39d95efa82c?auto=format&fit=crop&w=1200&q=72 1200w, https://images.unsplash.com/photo-1755114203680-d39d95efa82c?auto=format&fit=crop&w=1600&q=72 1600w, https://images.unsplash.com/photo-1755114203680-d39d95efa82c?auto=format&fit=crop&w=2400&q=72 2400w" sizes="100vw" width="1600" height="1200" alt="Drone view looking down on a suburban house with a gray asphalt shingle roof" fetchpriority="high" decoding="async">
+    <div class="roof-shade" aria-hidden="true"></div>
+    <h1 id="hero-title" class="roof-title">The roofing CRM<br>you <em>own</em>.</h1>
+  </div>
+</section>
+<section class="hero hero-after">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="rise">
+        <span class="pill"><b>Early access</b> Free and open source</span>
+        <p class="lead lead-big">BuilderOwn is free, open-source roofing CRM software. It runs your jobs from the first knock to the final payment: a job board, quotes, invoices, texting and email in one app built for the phone. Run it on your own server or have us run it, and never pay per seat.</p>
+        <div class="btns"><a class="btn btn-primary" href="/demo/proposal-builder/">Try the proposal demo</a><a class="btn btn-ghost" href="/hosting/">Have us set it up</a></div>
+        <small>Free under the Apache 2.0 license. Built by a roofer, for roofers and exterior contractors.</small>
+      </div>
+      <div class="rise d1 hero-photo"><figure class="photo " style="aspect-ratio:4/3"><img src="https://images.unsplash.com/photo-1635424709870-cdc6e64f0e20?auto=format&fit=crop&w=1200&q=70" srcset="https://images.unsplash.com/photo-1635424709870-cdc6e64f0e20?auto=format&fit=crop&w=640&q=70 640w, https://images.unsplash.com/photo-1635424709870-cdc6e64f0e20?auto=format&fit=crop&w=960&q=70 960w, https://images.unsplash.com/photo-1635424709870-cdc6e64f0e20?auto=format&fit=crop&w=1400&q=70 1400w, https://images.unsplash.com/photo-1635424709870-cdc6e64f0e20?auto=format&fit=crop&w=2000&q=70 2000w" sizes="(min-width: 960px) 50vw, 100vw" width="1200" height="900" alt="Two roofers in safety harnesses nailing shingles on a house roof" loading="lazy" decoding="async"></figure></div>
+      <div class="rise d2 hero-board"><div class="app" aria-hidden="true">
+  <div class="app-bar"><span class="m"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1d2c42"/><path d="M6.5 16.2 16 8.6l9.5 7.6" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 14.6V24h12v-9.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/><rect x="13.6" y="17.6" width="4.8" height="6.4" rx=".6" fill="#e0a868"/></svg></span><span>Today</span><span class="on">Jobs</span><span>Calendar</span><span>Inbox</span><span>Money</span><span>Map</span><span class="nj">+ New job</span></div>
+  <div class="app-tabs"><span class="on">Sales</span><span>Insurance</span><span>Roofing production</span><span>Gutter production</span></div>
+  <div class="board">
+    <div class="col"><div class="col-h"><i style="background:#64748b"></i>New lead <em>3</em></div>
+      <div class="jc"><b>Dana Whitfield</b><span>412 Maple Ridge Dr</span><div class="meta"><u>SR</u><span>12 photos</span><span>1d</span></div></div>
+      <div class="jc"><b>Marcus Bell</b><span>88 Canyon View Ln</span><div class="meta"><u>AK</u><span>3d</span></div></div>
+      <div class="jc"><b>Priya Shah</b><span>1907 Orchard Way</span><div class="meta"><u>SR</u><span class="late">9d</span></div></div></div>
+    <div class="col"><div class="col-h"><i style="background:#3b82f6"></i>Inspection set <em>2</em></div>
+      <div class="jc"><b>Tom Alvarez</b><span>55 Juniper Ct</span><div class="meta"><u>SR</u><span>Tue 9:00</span></div></div>
+      <div class="jc"><b>Hannah Cole</b><span>230 Elm Hollow Rd</span><div class="meta"><u>AK</u><span>Wed 2:30</span></div></div></div>
+    <div class="col"><div class="col-h"><i style="background:#c07a2c"></i>Proposal sent <em>2</em></div>
+      <div class="jc"><b>Garcia family</b><span>1482 E Sample Ln</span><div class="meta"><span class="val">$18,400</span><span>Opened 3x</span></div></div>
+      <div class="jc"><b>Lena Ortiz</b><span>77 Ridgecrest Ave</span><div class="meta"><span class="val">$9,850</span><span>2d</span></div></div></div>
+    <div class="col"><div class="col-h"><i style="background:#1d7a4c"></i>Sold <em>1</em></div>
+      <div class="jc"><b>Ben Okafor</b><span>12 Stonegate Pl</span><div class="meta"><span class="val">$21,300</span><span>Signed</span></div></div></div>
+  </div>
+</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec-white">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Why BuilderOwn</span><h2>Nobody should pay $800 a month for simple CRM software.</h2><p class="lead">Most contractors use a handful of features and pay for a hundred. BuilderOwn keeps what a roofing company actually uses, cuts the noise, and gives you the code.</p></div>
+    <div class="grid g3">
+      <div class="card "><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div><h3>You own it</h3><p>The code and your data live on a server you control. Export everything any time. Nobody can raise your price or shut you off.</p></div>
+      <div class="card "><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2A4.5 4.5 0 0 1 21 18.5"/></svg></div><h3>No per-seat fees</h3><p>Add every rep, office person and crew lead. You pay for the server, not the head count. A small server runs about the cost of a lunch a week.</p></div>
+      <div class="card "><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></div><h3>Built for the field</h3><p>Phone first. Creating a job takes under 30 seconds. Add it to your home screen and it works like an app, camera and all.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="grid g2" style="align-items:center;gap:48px">
+      <div>
+        <span class="eyebrow">How it fits together</span>
+        <h2>One core CRM. Add-ons when you need them.</h2>
+        <p class="lead">The core covers what a small to mid-size roofing company needs every day. Turn on an add-on when your business calls for it, and turn it off when it doesn't. Nobody sees screens they don't use.</p>
+        <div class="btns" style="margin-top:24px"><a class="btn btn-navy" href="/product/">See everything it does</a></div>
+      </div>
+      <div class="stack" role="img" aria-label="Three optional add-ons, Marketing, Door Knocking and Proposal Builder, sit on top of the core CRM.">
+        <div class="row">
+          <div class="blk add">Marketing<small>Leads, campaigns, forms</small></div>
+          <div class="blk add">Door Knocking<small>Canvassing map</small></div>
+          <div class="blk add">Proposal Builder<small>Kitchen-table selling</small></div>
+        </div>
+        <div class="blk core">Core CRM<small>Always on</small>
+          <div class="chips"><span>Job board</span><span>Automations</span><span>Quotes</span><span>Invoices and payments</span><span>Texting</span><span>Email</span><span>Photos</span><span>Calendar</span><span>Production</span><span>Reports</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec-navy">
+  <div class="wrap teaser">
+    <div>
+      <span class="eyebrow">Try it now</span>
+      <h2>Close more at the kitchen table.</h2>
+      <p>The Proposal Builder add-on gives the homeowner good, better and best options with monthly payments, add-ons, colors and signing, all on their phone or your tablet. The owner decides what reps can change, how low they can go, and what the homeowner sees.</p>
+      <p>Click through it yourself. It runs right in your browser with sample data.</p>
+      <div class="btns" style="margin-top:24px"><a class="btn btn-primary" href="/demo/proposal-builder/">Open the Proposal Builder demo</a></div>
+    </div>
+    <div class="phone" aria-hidden="true">
+      <div class="ph-top"><small>SUMMIT RIDGE ROOFING</small><b>Your new roof, Garcia family</b></div>
+      <div class="ph-body">
+        <div class="ph-opt"><b>Essentials</b><span class="p">$159<small>/mo</small></span><br><span>or $14,850 total</span></div>
+        <div class="ph-opt on"><b>Storm Guard</b><span class="p">$191<small>/mo</small></span><br><span>or $17,750 total</span></div>
+        <div class="ph-sign">Review and sign</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Two ways to start</span><h2>Run it yourself, or let us run it for you.</h2></div>
+    <div class="grid g2">
+      <div class="card path"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg></div><h3>Install it yourself</h3><p>If you or someone on your team is comfortable with a server, the guide walks you through it start to finish.</p>
+        <ul class="check"><li>Free, forever</li><li>Try it on your computer in about 15 minutes</li><li>Runs for your whole company on one small server</li></ul>
+        <div class="btns"><a class="btn btn-navy" href="/get-started/">Read the install guide</a></div></div>
+      <div class="card path"><div class="ic" style="background:var(--copper-tint);color:var(--copper-dark)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 11.5 12 4.5l8.5 7"/><path d="M6 10v10h12V10"/><path d="M10 20v-5h4v5"/></svg></div><h3>Have us set it up</h3><p>We set up the server, your company, your price book and your team, and help move your jobs, contacts and photos over from what you use now.</p>
+        <ul class="check"><li>Up and running without touching a server</li><li>Texting, email and payments connected</li><li>Hosting and updates handled</li></ul>
+        <div class="btns"><a class="btn btn-primary" href="/hosting/">See how we run it for you</a></div></div>
+    </div>
+    <h3 style="margin-top:48px">Side by side</h3>
+    <div class="tbl"><table class="vs-table">
+<caption class="sr">Self-hosted compared with hosted by us</caption>
+<thead><tr><th scope="col"></th><th scope="col">Run it yourself</th><th scope="col" class="us">We run it for you</th></tr></thead>
+<tbody>
+<tr><th scope="row">The software</th><td>Free. Every feature and every add-on.</td><td>The same software. Every feature and every add-on.</td></tr>
+<tr><th scope="row">What you pay</th><td>Your own small server, plus your texting minutes</td><td>A setup fee and a flat monthly fee. <a href="/onboard/">How it works</a></td></tr>
+<tr><th scope="row">Setup</th><td>You follow the <a href="/get-started/">install guide</a></td><td>We set up the server, your company, stages, price book and team</td></tr>
+<tr><th scope="row">Moving your data in</th><td>You enter or import it</td><td>We move your jobs, contacts and photos from what you use now</td></tr>
+<tr><th scope="row">Texting, email and payments</th><td>You connect your own accounts</td><td>We connect them with you. They stay in your company's name</td></tr>
+<tr><th scope="row">Updates</th><td>One command, whenever you choose</td><td>We apply them and check that everything still works</td></tr>
+<tr><th scope="row">Backups</th><td>Nightly backups you turn on and check</td><td>Nightly backups we run and test</td></tr>
+<tr><th scope="row">Security patches and uptime</th><td>On you</td><td>On us</td></tr>
+<tr><th scope="row">Help</th><td>The guide, and email when you're stuck</td><td>Direct help from the people who build it</td></tr>
+<tr><th scope="row">Your data</th><td>On your server. Download everything any time</td><td>Download everything any time, or move to your own server whenever you want</td></tr>
+</tbody></table></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Who it's for</span><h2>Built around how your trade sells and builds.</h2></div>
+    <div class="grid g4"><a class="card trade" href="/for/roofing/"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 11.5 12 4.5l8.5 7"/><path d="M6 10v10h12V10"/><path d="M10 20v-5h4v5"/></svg></div><h3>Roofing</h3><p>Inspections, good-better-best quotes, crews and warranties, from the first call to the final payment.</p><span class="more">See how it works</span></a><a class="card trade" href="/for/gutters/"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></div><h3>Gutters</h3><p>Quick quotes by the foot, fast installs, and the next job at the same address years later.</p><span class="more">See how it works</span></a><a class="card trade" href="/for/insurance-restoration/"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3.5L9 5.5h6L16.5 8H20v11H4z"/><circle cx="12" cy="13.5" r="3.4"/></svg></div><h3>Insurance restoration</h3><p>Claims, adjusters and photo reports on the job, with retail and insurance work kept apart.</p><span class="more">See how it works</span></a><a class="card trade" href="/for/door-to-door/"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-6.1-6.5-11A6.5 6.5 0 0 1 18.5 10c0 4.9-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg></div><h3>Door-to-door sales</h3><p>A knock map for your reps, with leads handed straight to the people who close them.</p><span class="more">See how it works</span></a></div>
+  </div>
+</section>
+
+<section class="sec-white">
+  <div class="wrap narrow">
+    <div class="sec-head"><span class="eyebrow">Questions</span><h2>Straight answers</h2></div>
+    <details class="faq"><summary>Is this a free roofing CRM?</summary><p>Yes. The software is released under the Apache 2.0 license, so you can use it, change it and run it for your business without paying us. You pay for your own server and for services you connect, like texting minutes. If you want us to set it up or host it, that's a paid service.</p></details>
+    <details class="faq"><summary>Who is it for?</summary><p>Small and mid-size roofing companies first, then gutters, siding, windows and other exterior trades: a <a href="/for/">CRM for contractors</a> who work on the outside of the house. Stages, job types, price book and trades are all yours to change.</p></details>
+    <details class="faq"><summary>How do I pick the best roofing CRM for my company?</summary><p>Start with what your team actually uses every day, count the real monthly cost for every person, and make sure you can get all your data out. Our <a href="/guides/choosing-a-roofing-crm/">roofing CRM buyer's checklist</a> walks through it.</p></details>
+    <details class="faq"><summary>Can I get my data out?</summary><p>Any time. The owner can download everything from Settings: jobs, people, quotes, invoices, photos and documents. And because it runs on your server, the database is yours too.</p></details>
+    <details class="faq"><summary>When can I use it?</summary><p>We're opening it up to a small group of roofing companies first. <a href="/contact/">Get on the early access list</a> and we'll reach out.</p></details>
+    <details class="faq"><summary>Does it work with my phone number and payment processor?</summary><p>Texting runs through your own Twilio number, and you can bring the number you already have. Email goes out through your Google Workspace or any mail server. Card payments go through your own processor: Square, Clover or a payment link you already use.</p></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap" style="text-align:center">
+    <h2>Stop renting your CRM.</h2>
+    <p class="lead" style="margin:0 auto 28px">Get on the early access list, or try the demo right now.</p>
+    <div class="btns" style="justify-content:center"><a class="btn btn-primary" href="/contact/">Get early access</a><a class="btn btn-ghost" href="/demo/">See the demo</a></div>
+  </div>
+</section>
+
 </main>
+<footer class="foot">
+  <div class="f-wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="/" aria-label="BuilderOwn home"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1d2c42"/><path d="M6.5 16.2 16 8.6l9.5 7.6" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 14.6V24h12v-9.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/><rect x="13.6" y="17.6" width="4.8" height="6.4" rx=".6" fill="#e0a868"/></svg><span>BuilderOwn</span></a>
+        <p>The open-source CRM for roofing and exterior contractors. Own your software instead of renting it.</p>
+      </div>
+      <div><h2>Product</h2><ul><li><a href="/product/">Core CRM</a></li><li><a href="/product/#addons">Add-ons</a></li><li><a href="/demo/">Demo</a></li><li><a href="/guides/choosing-a-roofing-crm/">Roofing CRM buyer's guide</a></li><li><a href="/about/">About</a></li></ul></div>
+      <div><h2>Who it's for</h2><ul><li><a href="/for/roofing/">Roofing</a></li><li><a href="/for/gutters/">Gutters</a></li><li><a href="/for/insurance-restoration/">Insurance restoration</a></li><li><a href="/for/door-to-door/">Door-to-door sales</a></li></ul></div>
+      <div><h2>Run it</h2><ul><li><a href="/get-started/">Get started</a></li><li><a href="/get-started/#server">Run it on a server</a></li><li><a href="/get-started/#compare">Self-hosted or hosted</a></li><li><a href="/hosting/">Have us run it</a></li><li><a href="/onboard/">Start onboarding</a></li></ul></div>
+      <div><h2>Community</h2><ul><li><a href="/community/#feedback">Share feedback</a></li><li><a href="/community/#features">Request a feature</a></li><li><a href="/community/#code">Suggest code</a></li><li><a href="https://github.com/BuilderOwn/community" rel="noopener">GitHub</a></li></ul></div>
+      <div><h2>Talk to us</h2><ul><li><a href="/contact/">Early access</a></li><li><a href="mailto:jacob@builderown.com">jacob@builderown.com</a></li></ul></div>
+    </div>
+    <p class="fine">&copy; 2026 Koyle Industries L.L.C. BuilderOwn is open-source software released under the Apache License 2.0 (code release coming soon). The BuilderOwn name and logo are trademarks of Koyle Industries L.L.C. <a href="/privacy/">Privacy</a> &middot; <a href="/terms/">Terms</a></p>
+  </div>
+</footer>
+<script src="/assets/site.js" defer></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0b1371687326469aa6b5e231348f6855"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

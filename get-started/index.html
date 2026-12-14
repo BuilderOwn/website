@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Self-Hosted Open-Source CRM for Contractors: Install Guide</title>
+<meta name="description" content="Install BuilderOwn, the free self-hosted, open-source CRM for contractors: try it on your computer, run it on a server, then connect texting, email and payments.">
+<link rel="canonical" href="https://builderown.com/get-started/">
+<meta name="theme-color" content="#1d2c42">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BuilderOwn">
+<meta property="og:title" content="Self-Hosted Open-Source CRM for Contractors: Install Guide">
+<meta property="og:description" content="Install BuilderOwn, the free self-hosted, open-source CRM for contractors: try it on your computer, run it on a server, then connect texting, email and payments.">
+<meta property="og:url" content="https://builderown.com/get-started/">
+<meta property="og:image" content="https://builderown.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/chrome.css">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="sitebar">
+  <div class="s-wrap">
+    <a class="brand" href="/" aria-label="BuilderOwn home"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1d2c42"/><path d="M6.5 16.2 16 8.6l9.5 7.6" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 14.6V24h12v-9.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/><rect x="13.6" y="17.6" width="4.8" height="6.4" rx=".6" fill="#e0a868"/></svg><span>BuilderOwn</span></a>
+    <nav class="nav" id="site-nav" aria-label="Main"><a href="/product/">Product</a><a href="/for/">Who it's for</a><a href="/hosting/">We run it</a><a href="/get-started/" aria-current="page">Get started</a><a href="/demo/">Demo</a><a href="/community/">Community</a><a class="s-cta" href="/onboard/">Start onboarding</a></nav>
+    <a class="s-cta" href="/onboard/">Start onboarding</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span></button>
+  </div>
+</header>
+<main id="main">
+
+<div class="page-head"><div class="wrap"><span class="eyebrow">Get started</span><h1>Install BuilderOwn, the self-hosted, open-source CRM</h1><p class="lead">Try the open-source CRM on your own computer first, then put it on a server for your whole company. Plain steps, copy-and-paste commands.</p></div></div>
+<div class="wrap" style="margin-top:-8px;margin-bottom:8px"><figure class="photo banner" style="aspect-ratio:21/8"><img src="https://images.unsplash.com/photo-1780445392484-5fb7d5610708?auto=format&fit=crop&w=1200&q=70" srcset="https://images.unsplash.com/photo-1780445392484-5fb7d5610708?auto=format&fit=crop&w=640&q=70 640w, https://images.unsplash.com/photo-1780445392484-5fb7d5610708?auto=format&fit=crop&w=960&q=70 960w, https://images.unsplash.com/photo-1780445392484-5fb7d5610708?auto=format&fit=crop&w=1400&q=70 1400w, https://images.unsplash.com/photo-1780445392484-5fb7d5610708?auto=format&fit=crop&w=2000&q=70 2000w" sizes="(min-width: 1180px) 1180px, 100vw" width="1200" height="457" alt="Hands fastening a metal roofing panel with a tool" loading="eager" fetchpriority="high" decoding="async"></figure></div>
+
+<section style="padding-top:0">
+  <div class="wrap doc">
+    <nav class="toc" aria-label="On this page"><b>On this page</b><ol>
+      <li><a href="#choose">Pick your path</a></li>
+      <li><a href="#compare">Yourself or hosted</a></li>
+      <li><a href="#need">What you need</a></li>
+      <li><a href="#try">Try it on your computer</a></li>
+      <li><a href="#server">Run it on a server</a></li>
+      <li><a href="#setup">Set up your company</a></li>
+      <li><a href="#addons">Turn on add-ons</a></li>
+      <li><a href="#connect">Connect texting, email and payments</a></li>
+      <li><a href="#phone">Put it on your phone</a></li>
+      <li><a href="#updates">Updates and backups</a></li>
+      <li><a href="#help">Get help</a></li>
+    </ol></nav>
+    <div class="doc-body">
+      <div class="note"><b>The code goes public soon.</b> We're opening BuilderOwn to a small group of roofing companies first. The steps below are the real ones; the download link starts working when the code is released. <a href="/contact/">Get on the early access list</a> and we'll send it to you.</div>
+
+      <h2 id="choose">Pick your path</h2>
+      <div class="choose">
+        <a href="#try"><b>Just try it</b><span>Run it on your own Windows or Mac computer. Nobody else can reach it.</span><em>About 15 minutes</em></a>
+        <a href="#server"><b>Run it for my company</b><span>Put it on a small cloud server with your own web address and HTTPS.</span><em>About an hour</em></a>
+        <a href="/onboard/"><b>Set it up for me</b><span>We do the server, setup and moving your data over.</span><em>Talk to us</em></a>
+      </div>
+      <h3 id="compare">Run it yourself, or have us run it?</h3>
+      <div class="tbl"><table class="vs-table">
+<caption class="sr">Self-hosted compared with hosted by us</caption>
+<thead><tr><th scope="col"></th><th scope="col">Run it yourself</th><th scope="col" class="us">We run it for you</th></tr></thead>
+<tbody>
+<tr><th scope="row">The software</th><td>Free. Every feature and every add-on.</td><td>The same software. Every feature and every add-on.</td></tr>
+<tr><th scope="row">What you pay</th><td>Your own small server, plus your texting minutes</td><td>A setup fee and a flat monthly fee. <a href="/onboard/">How it works</a></td></tr>
+<tr><th scope="row">Setup</th><td>You follow the <a href="/get-started/">install guide</a></td><td>We set up the server, your company, stages, price book and team</td></tr>
+<tr><th scope="row">Moving your data in</th><td>You enter or import it</td><td>We move your jobs, contacts and photos from what you use now</td></tr>
+<tr><th scope="row">Texting, email and payments</th><td>You connect your own accounts</td><td>We connect them with you. They stay in your company's name</td></tr>
+<tr><th scope="row">Updates</th><td>One command, whenever you choose</td><td>We apply them and check that everything still works</td></tr>
+<tr><th scope="row">Backups</th><td>Nightly backups you turn on and check</td><td>Nightly backups we run and test</td></tr>
+<tr><th scope="row">Security patches and uptime</th><td>On you</td><td>On us</td></tr>
+<tr><th scope="row">Help</th><td>The guide, and email when you're stuck</td><td>Direct help from the people who build it</td></tr>
+<tr><th scope="row">Your data</th><td>On your server. Download everything any time</td><td>Download everything any time, or move to your own server whenever you want</td></tr>
+</tbody></table></div>
+
+      <h2 id="need">What you need</h2>
+      <ul>
+        <li><b>Docker.</b> It packages the app, the database and everything they need, so you don't install them one by one. Free <a href="https://www.docker.com/products/docker-desktop/" rel="noopener">Docker Desktop</a> on a computer; on a server, one command installs it.</li>
+        <li><b>Git</b>, to download the code and get updates. It comes with most Macs; on Windows, install <a href="https://git-scm.com/download/win" rel="noopener">Git for Windows</a>.</li>
+        <li><b>For a server:</b> a cloud server with 4 GB of memory and 2 CPUs (Ubuntu 24.04), and a web address you own, like <code>crm.yourcompany.com</code>. That size handles a small to mid-size company with room to spare.</li>
+      </ul>
+
+      <h2 id="try">Try it on your computer</h2>
+      <ol class="steps">
+        <li><b>Install Docker Desktop</b> and open it once so it's running.</li>
+        <li><b>Download the code.</b> Open a terminal (on Windows, PowerShell) and run:
+<div class="code"><pre>git clone https://github.com/BuilderOwn/builderown.git
+cd builderown</pre></div></li>
+        <li><b>Make your settings file.</b> Copy the example:
+<div class="code"><pre>cp .env.example .env</pre></div>
+        Open <code>.env</code> in any text editor and change these:
+        <div class="tbl"><table><thead><tr><th>Setting</th><th>What to put</th></tr></thead><tbody>
+          <tr><td><code>PG_PASSWORD</code></td><td>A long random password for the database</td></tr>
+          <tr><td><code>DATABASE_APP_PASSWORD</code></td><td>A different long random password, 16 characters or more</td></tr>
+          <tr><td><code>OWNER_NAME</code>, <code>OWNER_EMAIL</code></td><td>Your name and the email you'll sign in with</td></tr>
+          <tr><td><code>OWNER_PASSWORD</code></td><td>Your first password, 12 characters or more. You can change it later in Settings.</td></tr>
+          <tr><td><code>COMPANY_NAME</code></td><td>Your company's name</td></tr>
+          <tr><td><code>COMPANY_STATE</code></td><td>Your state's two-letter code, like <code>UT</code></td></tr>
+        </tbody></table></div>
+        The app won't start while any password is still the example value. That's on purpose.</li>
+        <li><b>Start it:</b>
+<div class="code"><pre>docker compose up -d --build</pre></div>
+        The first start takes a few minutes while it builds.</li>
+        <li><b>Open <code>http://localhost:8080</code></b> and sign in with the email and password from your <code>.env</code>. You'll find sample jobs so you can click around; remove them later from Settings.</li>
+      </ol>
+      <div class="note navy"><b>Handy commands.</b> Stop it with <code>docker compose down</code> (your data is kept). Start it again with <code>docker compose up -d</code>. See what it's doing with <code>docker compose logs -f app</code>.</div>
+
+      <h2 id="server">Run it on a server</h2>
+      <p>This puts BuilderOwn on the internet at your own address with HTTPS, so your whole team can use it from anywhere. The steps use DigitalOcean, but any host with Ubuntu 24.04 works the same way.</p>
+      <ol class="steps">
+        <li><b>Create the server.</b> Ubuntu 24.04, 4 GB memory, 2 CPUs. Turn on the host's weekly backups. Copy the server's IP address.</li>
+        <li><b>Point your address at it.</b> Where your domain's DNS lives, add an <b>A record</b>: host <code>crm</code>, value the server's IP. Your existing website isn't affected.</li>
+        <li><b>Install Docker and lock the server down.</b> Sign in to the server (<code>ssh root@your-server-ip</code>) and run:
+<div class="code"><pre>curl -fsSL https://get.docker.com | sh
+ufw allow OpenSSH && ufw allow 80/tcp && ufw allow 443/tcp && ufw --force enable
+apt-get install -y unattended-upgrades</pre></div></li>
+        <li><b>Download the code:</b>
+<div class="code"><pre>git clone https://github.com/BuilderOwn/builderown.git /opt/crm
+cd /opt/crm
+cp .env.example .env
+nano .env</pre></div></li>
+        <li><b>Fill in <code>.env</code>.</b> Everything from <a href="#try">the table above</a>, plus:
+        <div class="tbl"><table><thead><tr><th>Setting</th><th>What to put</th></tr></thead><tbody>
+          <tr><td><code>CRM_DOMAIN</code></td><td><code>crm.yourcompany.com</code></td></tr>
+          <tr><td><code>APP_URL</code></td><td><code>https://crm.yourcompany.com</code></td></tr>
+          <tr><td><code>DEPLOYMENT_MODE</code></td><td><code>self_hosted</code> when the server runs just your company</td></tr>
+          <tr><td><code>CREDENTIALS_KEY</code></td><td>Make one with <code>openssl rand -base64 32</code>. It locks up the texting, email and payment keys you save in Settings.</td></tr>
+          <tr><td><code>SEED_SAMPLE_JOBS</code></td><td><code>false</code></td></tr>
+          <tr><td><code>SUPPORT_EMAIL</code></td><td>Optional: where your team writes for help</td></tr>
+        </tbody></table></div>
+        Leave <code>APP_PORT</code> as it is. The app stays private behind the built-in HTTPS proxy.</li>
+        <li><b>Start it:</b>
+<div class="code"><pre>docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d --build</pre></div>
+        Open <code>https://crm.yourcompany.com</code>. The HTTPS certificate is set up automatically within a minute of the first start.</li>
+        <li><b>Turn on nightly backups:</b>
+<div class="code"><pre>(crontab -l 2>/dev/null; echo "15 3 * * * /opt/crm/scripts/backup.sh >> /var/log/crm-backup.log 2>&1") | crontab -</pre></div>
+        Every night at 3:15 it saves the database and your photos, keeps a rolling history, and cleans up after itself.</li>
+      </ol>
+      <div class="note"><b>Maps and address search.</b> BuilderOwn works out of the box with free maps and address lookups. For sharper satellite imagery and Google address search, add your own Google Maps keys to <code>.env</code>. The <code>docs/HOSTING.md</code> file in the code walks through it, with a spending cap.</div>
+
+      <h2 id="setup">Set up your company</h2>
+      <p>Sign in as the owner and open <b>Settings, then Get started, then Setup checklist</b>. It walks you through the rest in order:</p>
+      <ul>
+        <li><b>Business info:</b> name, logo, phone, address and service area. Your branding is what customers see; BuilderOwn's isn't.</li>
+        <li><b>Job stages and job types:</b> rename, add or remove anything to match how you sell.</li>
+        <li><b>Price book and quote templates:</b> the starter prices are marked as test prices. Replace them with yours.</li>
+        <li><b>Contracts and warranty:</b> your agreement, terms and warranty wording.</li>
+        <li><b>Team:</b> invite people and give each a role: Owner, Admin, Office, Sales, Crew, Door Knocker or Marketing.</li>
+      </ul>
+
+      <h2 id="addons">Turn on add-ons</h2>
+      <p>Open <b>Settings, then Company, then Modules</b> (owner only). Switch on Marketing, Door Knocking or the Proposal Builder when you need them. Switching one off hides its screens for everyone and keeps the data.</p>
+      <div class="note navy"><b>Door Knocking map data.</b> The map shows every home in areas with loaded parcel data. Utah is loaded with one command today, and more states are on the way.</div>
+
+      <h2 id="connect">Connect texting, email and payments</h2>
+      <div class="tbl"><table><thead><tr><th>What</th><th>Where</th><th>You'll need</th></tr></thead><tbody>
+        <tr><td>Texting and calls</td><td>Settings, Messages, Texting</td><td>A Twilio account and number. You can bring the number you have now. Start your texting registration early: carriers take a few days to approve it.</td></tr>
+        <tr><td>Email</td><td>Settings, Messages, Email</td><td>Google Workspace ("Connect Google"), or any mail server's details</td></tr>
+        <tr><td>Card payments</td><td>Settings, Getting paid, Payments</td><td>Your Square or Clover account, or a payment link you already use</td></tr>
+        <tr><td>Your AI</td><td>Settings, AI</td><td>Claude or ChatGPT, if you want to connect one. You choose what it may do without asking.</td></tr>
+      </tbody></table></div>
+
+      <h2 id="phone">Put it on your phone</h2>
+      <p>Open your BuilderOwn address on your phone. On iPhone, tap Share, then <b>Add to Home Screen</b>. On Android, tap the menu, then <b>Install app</b>. It opens full screen like any app, uses the camera for photos, and can send you alerts.</p>
+
+      <h2 id="updates">Updates and backups</h2>
+      <p>To update a server to the newest version, run this from <code>/opt/crm</code>. It pulls the latest code, rebuilds and restarts. Database changes apply on their own.</p>
+<div class="code"><pre>./scripts/backup.sh
+./scripts/deploy.sh</pre></div>
+      <p>Backups land in <code>/opt/crm/backups</code>. Step-by-step restore instructions are in <code>docs/HOSTING.md</code>. Practice a restore once, before you ever need it.</p>
+
+      <h2 id="help">Get help</h2>
+      <p>Stuck, or rather not deal with servers at all? <a href="/contact/">Tell us what you need</a> or email <a href="mailto:jacob@builderown.com">jacob@builderown.com</a>. We can set up the server, configure your company and move your data over from what you use now.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="f-wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="/" aria-label="BuilderOwn home"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1d2c42"/><path d="M6.5 16.2 16 8.6l9.5 7.6" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 14.6V24h12v-9.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/><rect x="13.6" y="17.6" width="4.8" height="6.4" rx=".6" fill="#e0a868"/></svg><span>BuilderOwn</span></a>
+        <p>The open-source CRM for roofing and exterior contractors. Own your software instead of renting it.</p>
+      </div>
+      <div><h2>Product</h2><ul><li><a href="/product/">Core CRM</a></li><li><a href="/product/#addons">Add-ons</a></li><li><a href="/demo/">Demo</a></li><li><a href="/guides/choosing-a-roofing-crm/">Roofing CRM buyer's guide</a></li><li><a href="/about/">About</a></li></ul></div>
+      <div><h2>Who it's for</h2><ul><li><a href="/for/roofing/">Roofing</a></li><li><a href="/for/gutters/">Gutters</a></li><li><a href="/for/insurance-restoration/">Insurance restoration</a></li><li><a href="/for/door-to-door/">Door-to-door sales</a></li></ul></div>
+      <div><h2>Run it</h2><ul><li><a href="/get-started/">Get started</a></li><li><a href="/get-started/#server">Run it on a server</a></li><li><a href="/get-started/#compare">Self-hosted or hosted</a></li><li><a href="/hosting/">Have us run it</a></li><li><a href="/onboard/">Start onboarding</a></li></ul></div>
+      <div><h2>Community</h2><ul><li><a href="/community/#feedback">Share feedback</a></li><li><a href="/community/#features">Request a feature</a></li><li><a href="/community/#code">Suggest code</a></li><li><a href="https://github.com/BuilderOwn/community" rel="noopener">GitHub</a></li></ul></div>
+      <div><h2>Talk to us</h2><ul><li><a href="/contact/">Early access</a></li><li><a href="mailto:jacob@builderown.com">jacob@builderown.com</a></li></ul></div>
+    </div>
+    <p class="fine">&copy; 2026 Koyle Industries L.L.C. BuilderOwn is open-source software released under the Apache License 2.0 (code release coming soon). The BuilderOwn name and logo are trademarks of Koyle Industries L.L.C. <a href="/privacy/">Privacy</a> &middot; <a href="/terms/">Terms</a></p>
+  </div>
+</footer>
+<script src="/assets/site.js" defer></script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0b1371687326469aa6b5e231348f6855"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

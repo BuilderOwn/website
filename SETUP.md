@@ -44,8 +44,37 @@ Only one SPF record is allowed. If another service ever needs to send as @builde
 - No competitor CRM names in copy. No No Middleman branding: BuilderOwn stands on its own.
 - Contact address on the site: jacob@builderown.com.
 
-## Still to do (not part of this setup)
+## Site layout
 
-- The real site (Claude Code).
-- `sitemap.xml` and `robots.txt`, then submit the sitemap in Search Console.
-- Optionally: favicon, social share image, a contact or waitlist form (Netlify Forms works on the free plan).
+| Path | Page |
+| --- | --- |
+| `/` | Home |
+| `/hosting/` | "We run it for you": hosted setup offer, founding partners, no go-live guarantee. Buttons go to `/onboard/` |
+| `/onboard/` | Onboarding: step 1 is the "Hosting and setup" lead form from app.builderown.com (iframe; leads land as New Lead jobs, source Website, in BuilderOwn's own company), step 2 is Jacob's Google Calendar booking page ("30 min with Jacob", embedded), then the 10 steps to go-live with You / Us / Time for each. Header CTA "Start onboarding" points here |
+| `/onboard/share-access/` | How customers give us access to their old software (add a user, make a key, or export), our rules, and "Moving from X" steps per tool with links to each vendor's help pages. The only page allowed to name competitor tools |
+| `/community/` | Feedback, feature requests, code suggestions. Feedback form is Netlify Forms (form name `feedback`), thanks at `/community/thanks/`. Links to the public repo `github.com/BuilderOwn/community` (issues with forms, Discussions on) |
+| `/product/` | Core CRM and add-ons |
+| `/get-started/` | Install and run guide (repo link `github.com/BuilderOwn/builderown` is a placeholder until the code is public) |
+| `/demo/` | Demo hub |
+| `/demo/proposal-builder/` | Interactive Proposal Builder demo, sample data only (fictional "Summit Ridge Roofing") |
+| `/for/` and `/for/<trade>/` | Who it's for: roofing, gutters, insurance-restoration, door-to-door |
+| `/about/` | About BuilderOwn (founder story to come; placeholder comment marks where it goes) |
+| `/privacy/`, `/terms/` | Website privacy policy and terms of use (not legal advice; have a lawyer review before paid customers) |
+| `/contact/` | Early access form (Netlify Forms, form name `early-access`), thanks page at `/contact/thanks/` |
+| `/404.html` | Not found |
+
+- `assets/chrome.css`: header and footer (own class names and `--bo-*` variables so demo pages can use them without clashes), plus the self-hosted Inter font.
+- `assets/site.css`: everything else on the regular pages. Colors are the CRM's tokens (navy `#1d2c42`, copper `#ad5f1a`).
+- `assets/site.js`: phone menu and the Copy buttons on code blocks.
+- The header and footer are repeated in every page. Change them in all pages together.
+- The Proposal Builder demo carries its own styles and script; it loads `chrome.css` only.
+- The lead form URL, booking link and community repo are constants at the top of the generator (`LEADFORM`, `BOOKING`, `GH`). If the CRM form gets a new link, change `LEADFORM`.
+- Netlify Forms needs **form detection** turned on (Netlify: Project configuration, Forms). Submissions show under Forms and can be emailed to jacob@builderown.com.
+
+## Still to do
+
+- Submit `/sitemap.xml` in Search Console once the site is live.
+- Point the install guide at the real public repo when the CRM code is released, and remove the "code goes public soon" note on `/get-started/`.
+- More demos (job board, door knocking map, automations).
+- Netlify: turn on email notifications for the `feedback` form so it reaches jacob@builderown.com.
+- When the code goes public, point "Suggest code" on `/community/` at the code repo and add the contributor agreement bot.
