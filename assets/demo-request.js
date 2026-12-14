@@ -13,7 +13,7 @@
   if (head && new URLSearchParams(window.location.search).get('s') === 'queued') {
     head.textContent = 'Got it';
     document.getElementById('t-body').textContent =
-      "We have your request. We'll email your demo login within one business day. If you'd rather see it with a person, book a walkthrough below.";
+      "We have your request. Within one business day we'll email you your demo login or a time to walk through BuilderOwn together. Want to pick a time now? Book a walkthrough below.";
   }
 
   var form = document.getElementById('demo-form');
@@ -123,6 +123,8 @@
     })
       .then(function (r) {
         clearTimeout(timer);
+        // 202 = the demo server saved the request but is holding it (capacity or a check): no login is on its way yet.
+        if (r.status === 202) return finish('queued');
         if (r.ok) return finish('sent');
         if (r.status === 429) {
           busy(false);

@@ -84,6 +84,9 @@ Only one SPF record is allowed. If another service ever needs to send as @builde
 - Netlify: turn on email notifications for the `feedback` form so it reaches jacob@builderown.com.
 - When the code goes public, point "Suggest code" on `/community/` at the code repo and add the contributor agreement bot.
 
+## Demo requests before the demo server's sign-up endpoint is live
+Every request lands in Netlify Forms (form `demo-request`) and emails Jacob. Until automatic sandboxes pass the end-to-end check, answer each one within one business day with a booking link for a walkthrough. Don't hand out the shared demo logins to people you haven't talked to: prospects there can see each other's typing, and texting and email aren't locked off. Before acting on a Netlify entry, check BuilderOwn's pipeline: a request that timed out on the website may still have made a sandbox.
+
 ## When the demo server's sign-up endpoint goes live
-- Put the public Turnstile site key in `assets/demo-request.js` (`TURNSTILE_SITE_KEY`).
-- Change "We email your login, within one business day at most" back to "Your login comes by email in minutes" on /, /demo/, /demo/request/ (page text and meta) and /onboard/, but only after a real request has gone end to end.
+- Put the public Turnstile site key in `assets/demo-request.js` (`TURNSTILE_SITE_KEY`) and deploy it BEFORE the demo server's Turnstile secret is set, so real requests carry a token.
+- Change "We email your login, within one business day at most" back to "Your login comes by email in minutes" (and "We email you within one business day at most" back to the login wording) on /, /demo/, /demo/request/ (page text and meta) and /onboard/, but only after a real request has gone end to end.
