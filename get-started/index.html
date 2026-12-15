@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Self-Hosted Contractor CRM: Install Guide | BuilderOwn</title>
-<meta name="description" content="How to install BuilderOwn, the contractor CRM you own, once the code is public: try it on your computer, run it on a server, connect texting and email.">
+<title>Self-Hosted CRM for Contractors: Install Guide | BuilderOwn</title>
+<meta name="description" content="Run BuilderOwn, a self-hosted CRM for contractors, on your own computer or server: what you need, copy-and-paste steps, texting, email and backups.">
 <link rel="canonical" href="https://builderown.com/get-started/">
 <meta name="theme-color" content="#1d2c42">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -12,34 +12,35 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BuilderOwn">
-<meta property="og:title" content="Self-Hosted Open-Source CRM for Contractors: Install Guide">
-<meta property="og:description" content="How to install BuilderOwn, the contractor CRM you own, once the code is public: try it on your computer, run it on a server, connect texting and email.">
+<meta property="og:title" content="Self-Hosted CRM for Contractors: Install Guide | BuilderOwn">
+<meta property="og:description" content="Run BuilderOwn, a self-hosted CRM for contractors, on your own computer or server: what you need, copy-and-paste steps, texting, email and backups.">
 <meta property="og:url" content="https://builderown.com/get-started/">
 <meta property="og:image" content="https://builderown.com/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Self-Hosted Open-Source CRM for Contractors: Install Guide">
-<meta name="twitter:description" content="How to install BuilderOwn, the contractor CRM you own, once the code is public: try it on your computer, run it on a server, connect texting and email.">
+<meta name="twitter:title" content="Self-Hosted CRM for Contractors: Install Guide | BuilderOwn">
+<meta name="twitter:description" content="Run BuilderOwn, a self-hosted CRM for contractors, on your own computer or server: what you need, copy-and-paste steps, texting, email and backups.">
 <meta name="twitter:image" content="https://builderown.com/assets/og.png">
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
 <link rel="stylesheet" href="/assets/chrome.css">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://builderown.com/"},{"@type":"ListItem","position":2,"name":"Install guide","item":"https://builderown.com/get-started/"}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="sitebar">
   <div class="s-wrap">
     <a class="brand" href="/" aria-label="BuilderOwn home"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1d2c42"/><path d="M6.5 16.2 16 8.6l9.5 7.6" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 14.6V24h12v-9.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/><rect x="13.6" y="17.6" width="4.8" height="6.4" rx=".6" fill="#e0a868"/></svg><span>BuilderOwn</span></a>
-    <nav class="nav" id="site-nav" aria-label="Main"><a href="/product/">Product</a><a href="/for/">Who it's for</a><a href="/hosting/">We run it</a><a href="/get-started/" aria-current="page">Run it yourself</a><a href="/demo/">Demo</a><a href="/community/">Community</a><a href="/onboard/">Start onboarding</a><a class="s-cta" href="/demo/request/">Get a demo login</a></nav>
+    <nav class="nav" id="site-nav" aria-label="Main"><a href="/product/">Product</a><a href="/for/">Trades</a><a href="/demo/">Demo</a><a href="/hosting/">Hosting</a><a href="/get-started/" aria-current="page">Install guide</a></nav>
     <a class="s-cta" href="/demo/request/">Get a demo login</a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span></button>
   </div>
 </header>
 <main id="main">
 
-<div class="page-head"><div class="wrap"><span class="eyebrow">Get started</span><h1>Install BuilderOwn on your own server</h1><p class="lead">Once the code is public, try the CRM on your own computer first, then put it on a server for your whole company. Plain steps, copy-and-paste commands.</p></div></div>
-<div class="wrap" style="margin-top:-8px;margin-bottom:8px"><figure class="photo banner" style="aspect-ratio:21/8"><img src="https://images.unsplash.com/photo-1780445392484-5fb7d5610708?auto=format&fit=crop&w=1200&q=70" srcset="https://images.unsplash.com/photo-1780445392484-5fb7d5610708?auto=format&fit=crop&w=640&q=70 640w, https://images.unsplash.com/photo-1780445392484-5fb7d5610708?auto=format&fit=crop&w=960&q=70 960w, https://images.unsplash.com/photo-1780445392484-5fb7d5610708?auto=format&fit=crop&w=1400&q=70 1400w, https://images.unsplash.com/photo-1780445392484-5fb7d5610708?auto=format&fit=crop&w=2000&q=70 2000w" sizes="(min-width: 1180px) 1180px, 100vw" width="1200" height="457" alt="Hands fastening a metal roofing panel with a tool" loading="eager" fetchpriority="high" decoding="async"></figure></div>
+<div class="page-head"><div class="wrap"><h1>Install BuilderOwn on your own server</h1><p class="lead">BuilderOwn is a self-hosted CRM for contractors. Once the code is public, try it on your own computer first, then put it on a server for your whole company. Plain steps, copy-and-paste commands.</p></div></div>
+<div class="wrap photo-band"><figure class="photo banner" style="aspect-ratio:21/8"><img src="https://images.unsplash.com/photo-1780445392484-5fb7d5610708?auto=format&fit=crop&w=1200&q=70" srcset="https://images.unsplash.com/photo-1780445392484-5fb7d5610708?auto=format&fit=crop&w=640&q=70 640w, https://images.unsplash.com/photo-1780445392484-5fb7d5610708?auto=format&fit=crop&w=960&q=70 960w, https://images.unsplash.com/photo-1780445392484-5fb7d5610708?auto=format&fit=crop&w=1400&q=70 1400w, https://images.unsplash.com/photo-1780445392484-5fb7d5610708?auto=format&fit=crop&w=2000&q=70 2000w" sizes="(min-width: 1180px) 1100px, 100vw" width="1200" height="457" alt="Hands fastening a metal roofing panel with a tool" loading="eager" fetchpriority="high" decoding="async"></figure></div>
 
 <section style="padding-top:0">
   <div class="wrap doc">
@@ -57,7 +58,7 @@
       <li><a href="#help">Get help</a></li>
     </ol></nav>
     <div class="doc-body">
-      <div class="note"><b>The code goes public soon.</b> We're opening BuilderOwn to a small group of companies first. The steps below are the real ones; the download link starts working once the code is public. Want to see it now? <a href="/demo/request/">Get a demo login</a>.</div>
+      <div class="note"><b>The code goes public soon.</b> We're opening BuilderOwn to a small group of companies first. The steps below are the real ones; the download link starts working once the code is public. Want to see it now? <a href="/demo/request/">Get a demo login</a>. <a href="/open-source/">What's free and what the license means</a>.</div>
 
       <h2 id="choose">Pick your path</h2>
       <div class="choose">
@@ -70,7 +71,7 @@
 <caption class="sr">Self-hosted compared with hosted by us</caption>
 <thead><tr><th scope="col"></th><th scope="col">Run it yourself</th><th scope="col" class="us">We run it for you</th></tr></thead>
 <tbody>
-<tr><th scope="row">The software</th><td>The core CRM will be free and open source (code release coming soon)</td><td>The same software, set up and run for you</td></tr>
+<tr><th scope="row">The software</th><td>The core CRM and every add-on will be free and open source (code release coming soon)</td><td>The same software, set up and run for you</td></tr>
 <tr><th scope="row">What you pay</th><td>Your own small server, plus your texting minutes</td><td>A setup fee and a flat monthly fee. <a href="/onboard/">How it works</a></td></tr>
 <tr><th scope="row">Setup</th><td>You follow the <a href="/get-started/">install guide</a></td><td>We set up the server, your company, stages, price book and team</td></tr>
 <tr><th scope="row">Moving your data in</th><td>You enter it</td><td>We help move your jobs, contacts and photos, and tell you exactly what comes over before you sign</td></tr>
@@ -192,11 +193,11 @@ nano .env</pre></div></li>
         <a class="brand" href="/" aria-label="BuilderOwn home"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1d2c42"/><path d="M6.5 16.2 16 8.6l9.5 7.6" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 14.6V24h12v-9.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/><rect x="13.6" y="17.6" width="4.8" height="6.4" rx=".6" fill="#e0a868"/></svg><span>BuilderOwn</span></a>
         <p>The contractor CRM you own. Open source soon.</p>
       </div>
-      <div><h2>Product</h2><ul><li><a href="/product/">Core CRM</a></li><li><a href="/product/#addons">Add-ons</a></li><li><a href="/demo/">Demo</a></li><li><a href="/guides/choosing-a-contractor-crm/">Contractor CRM buyer's guide</a></li><li><a href="/about/">About</a></li></ul></div>
-      <div><h2>Who it's for</h2><ul><li><a href="/for/roofing/">Roofing</a></li><li><a href="/for/gutters/">Gutters</a></li><li><a href="/for/siding/">Siding</a></li><li><a href="/for/windows-and-doors/">Windows and doors</a></li><li><a href="/for/insurance-restoration/">Insurance restoration</a></li><li><a href="/for/remodeling/">Remodeling</a></li><li><a href="/for/door-to-door/">Door-to-door sales</a></li><li><a href="/guides/choosing-a-roofing-crm/">Roofing CRM buyer's guide</a></li></ul></div>
-      <div><h2>Run it</h2><ul><li><a href="/get-started/">Install guide</a></li><li><a href="/get-started/#server">Run it on a server</a></li><li><a href="/get-started/#compare">Self-hosted or hosted</a></li><li><a href="/hosting/">Have us run it</a></li><li><a href="/onboard/">Start onboarding</a></li></ul></div>
+      <div><h2>Product</h2><ul><li><a href="/product/">Core CRM</a></li><li><a href="/product/#addons">Add-ons</a></li><li><a href="/demo/">Demo</a></li><li><a href="/demo/proposal-builder/">Proposal Builder</a></li><li><a href="/guides/choosing-a-contractor-crm/">Contractor CRM guide</a></li><li><a href="/about/">About</a></li></ul></div>
+      <div><h2>Trades</h2><ul><li><a href="/for/roofing/">Roofing</a></li><li><a href="/for/gutters/">Gutters</a></li><li><a href="/for/siding/">Siding</a></li><li><a href="/for/windows-and-doors/">Windows and doors</a></li><li><a href="/for/insurance-restoration/">Insurance restoration</a></li><li><a href="/for/remodeling/">Remodeling</a></li><li><a href="/for/door-to-door/">Door-to-door sales</a></li><li><a href="/guides/choosing-a-roofing-crm/">Roofing CRM guide</a></li></ul></div>
+      <div><h2>Run it</h2><ul><li><a href="/hosting/">Hosting</a></li><li><a href="/onboard/#path">Onboarding steps</a></li><li><a href="/open-source/">Open source</a></li><li><a href="/get-started/">Install guide</a></li><li><a href="/get-started/#server">Run it on a server</a></li><li><a href="/get-started/#compare">Self-hosted or hosted</a></li></ul></div>
       <div><h2>Community</h2><ul><li><a href="/community/#feedback">Share feedback</a></li><li><a href="/community/#features">Request a feature</a></li><li><a href="/community/#code">Suggest code</a></li><li><a href="https://github.com/BuilderOwn/community" rel="noopener">GitHub</a></li></ul></div>
-      <div><h2>Talk to us</h2><ul><li><a href="/demo/request/">Get a demo login</a></li><li><a href="/contact/">Contact</a></li><li><a href="mailto:jacob@builderown.com">jacob@builderown.com</a></li></ul></div>
+      <div><h2>Talk to us</h2><ul><li><a href="/demo/request/">Get a demo login</a></li><li><a href="/onboard/">Have us set it up</a></li><li><a href="/contact/">Contact</a></li><li><a href="mailto:jacob@builderown.com">Email us</a></li></ul></div>
     </div>
     <p class="fine">&copy; 2026 Koyle Industries L.L.C. BuilderOwn will be released as open source under the GNU Affero General Public License v3.0, AGPL-3.0 (code release coming soon). The BuilderOwn name and logo are trademarks of Koyle Industries L.L.C. <a href="/privacy/">Privacy</a> &middot; <a href="/terms/">Terms</a> &middot; <a href="/demo/terms/">Demo terms</a><br>Accessibility: Trouble using this site? Email <a href="mailto:jacob@builderown.com">jacob@builderown.com</a></p>
   </div>
