@@ -46,12 +46,12 @@
 .foot a:hover{color:#fff;text-decoration:underline}
 .foot .brand{color:#fff}
 .foot p{margin:12px 0 0;max-width:36ch}
-.foot-grid{display:grid;grid-template-columns:2fr repeat(5,1fr);gap:28px}
+.foot-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:24px}
 .foot h2{color:#fff;font-size:15px;letter-spacing:0;text-transform:none;margin:0 0 12px;font-weight:700}
 .foot ul{list-style:none;padding:0;margin:0}
 .foot li{margin:2px 0}
 .foot li a{display:inline-block;padding:6px 0}
 .foot .fine{border-top:1px solid #2f4562;margin-top:40px;padding-top:20px;font-size:13px;color:#93a3bb;max-width:none}
 .foot li{overflow-wrap:anywhere}
-@media (max-width:1100px){.foot-grid{grid-template-columns:repeat(3,1fr)}.foot-grid>div:first-child{grid-column:1/-1}}
+@media (max-width:1180px){.foot-grid{grid-template-columns:repeat(3,1fr)}.foot-grid>div:first-child{grid-column:1/-1}}
 @media (max-width:760px){.foot-grid{grid-template-columns:1fr 1fr}.foot-grid>div:first-child{grid-column:1/-1}}
