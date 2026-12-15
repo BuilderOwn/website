@@ -6,7 +6,7 @@
   'use strict';
   // Settings. TURNSTILE_SITE_KEY is the public site key from Cloudflare Turnstile (safe to publish). Empty = no widget.
   var API = 'https://demo.builderown.com/api/public/demo-requests';
-  var TURNSTILE_SITE_KEY = '';
+  var TURNSTILE_SITE_KEY = '0x4AAAAAAGv_uh0kdcpIMpXT';
 
   // The thanks page: a request the demo server couldn't take right away says so.
   var head = document.getElementById('t-head');
