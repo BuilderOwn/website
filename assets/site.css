@@ -59,7 +59,7 @@ section{padding:clamp(56px,8vw,96px) 0}
 .app{background:#fff;border:1px solid var(--line);border-radius:18px 18px 0 0;box-shadow:0 30px 60px -30px rgb(29 44 66 / .35);overflow:hidden;margin-top:8px}
 .app-bar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid var(--line);font-size:13px;font-weight:600;color:var(--ink);overflow:hidden;white-space:nowrap}
 .app-bar .m{width:26px;height:26px;flex:none;margin-right:6px;padding:0}
-.app-bar .m svg{width:26px;height:26px;display:block}
+.app-bar .m svg{width:26px;height:26px;display:block;color:var(--navy-ink)}
 .app-bar span{padding:5px 9px;border-radius:8px}
 .app-bar span.on{background:var(--navy-soft)}
 .app-bar .nj{margin-left:auto;background:var(--copper);color:#fff;border-radius:10px;padding:6px 12px;flex:none}
